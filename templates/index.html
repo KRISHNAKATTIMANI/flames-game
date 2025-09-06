@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FLAMES – Fun Relationship Calculator</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <main class="container">
+    <section class="card">
+      <h1>🔥 FLAMES</h1>
+      <p class="muted">Fun, classic game. Enter two names and see the result.</p>
+
+      <form id="flamesForm" class="form">
+        <div class="field">
+          <label for="name1">Your Name</label>
+          <input id="name1" name="name1" type="text" placeholder="e.g., Krishna" required />
+        </div>
+        <div class="field">
+          <label for="name2">Partner's Name</label>
+          <input id="name2" name="name2" type="text" placeholder="e.g., Priya" required />
+        </div>
+        <button class="btn" type="submit">Calculate</button>
+      </form>
+
+      <div id="result" class="result" aria-live="polite"></div>
+
+      <details class="how">
+        <summary>How it works</summary>
+        <ol>
+          <li>Letters common to both names are removed.</li>
+          <li>Count the remaining letters.</li>
+          <li>Use the count to eliminate letters from <strong>F L A M E S</strong> until one remains.</li>
+        </ol>
+      </details>
+    </section>
+
+    <footer class="footer">
+      <span>Made with Flask · FLAMES is just for fun 🙂</span>
+      <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer">Flask Docs</a>
+    </footer>
+  </main>
+
+  <script src="/static/script.js"></script>
+</body>
+</html>
